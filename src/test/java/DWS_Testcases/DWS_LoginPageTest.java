@@ -1,0 +1,38 @@
+package DWS_Testcases;
+
+import java.time.Duration;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.testng.annotations.Test;
+
+import DWS_pages.DWS_HomePage;
+import DWS_pages.DWS_LoginPage;
+
+public class DWS_LoginPageTest {
+	
+	@Test
+	public void TC3() throws InterruptedException {
+		WebDriver driver=new ChromeDriver();
+		driver.manage().window().maximize();
+		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(15));
+		driver.get("https://demowebshop.tricentis.com/");
+		
+		//create object of homepage
+		DWS_HomePage homepage=new DWS_HomePage(driver);
+		homepage.clickloginlink();
+		Thread.sleep(2000);
+		//create objcet of login link;
+		DWS_LoginPage loginpage=new DWS_LoginPage(driver);
+		loginpage.enteremailid("vittamadhusele@gmail.com");
+		Thread.sleep(2000);
+		loginpage.enterpassword("abc@123");
+		Thread.sleep(2000);
+		loginpage.clickonloginbtn();
+		Thread.sleep(2000);
+		driver.quit();
+		
+	}
+	
+
+}
