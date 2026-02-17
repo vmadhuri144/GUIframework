@@ -3,9 +3,9 @@
 <suite name="Suite">
   <test thread-count="5" name="Test">
     <classes>
-      <class name="maven_basics.DWS_SearchTest"/>
-      <class name="maven_basics.DMS_SubscribeTest"/>
-      <class name="maven_basics.demoTest"/>
+      <class name="DWS_Testcases.maven_basics.maven_basics.DWS_SearchTest"/>
+      <class name="DWS_Testcases.maven_basics.maven_basics.DMS_SubscribeTest"/>
+      <class name="DWS_Testcases.maven_basics.maven_basics.demoTest"/>
     </classes>
   </test> <!-- Test -->
 </suite> <!-- Suite -->
