@@ -45,6 +45,7 @@ public class DWS_LoginPageTest {
 		String PASSWORD=System.getProperty("password");
 		System.out.println(URL);
 		System.out.println(BROWSER);
+		System.out.println(BROWSER);
 		System.out.println(USERNAME);
 		System.out.println(PASSWORD);
 	}
