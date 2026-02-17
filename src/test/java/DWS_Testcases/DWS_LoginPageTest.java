@@ -38,5 +38,8 @@ public class DWS_LoginPageTest {
 	public void sample() {
 		System.out.println("ok");
 	}
+	public void sample2() {
+		System.out.println("ok");
+	}
 
 }
