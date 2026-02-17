@@ -34,9 +34,19 @@ public class DWS_LoginPageTest {
 		
 	}
 	
+	
+	
 	@Test
 	public void sample() {
 		System.out.println("ok");
+		String URL=System.getProperty("url");
+		String BROWSER=System.getProperty("browser");
+		String USERNAME=System.getProperty("username");
+		String PASSWORD=System.getProperty("password");
+		System.out.println(URL);
+		System.out.println(BROWSER);
+		System.out.println(USERNAME);
+		System.out.println(PASSWORD);
 	}
 	public void sample2() {
 		System.out.println("ok");

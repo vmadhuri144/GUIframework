@@ -43,7 +43,7 @@
         <version>3.5.4</version>
         <configuration>
           <suiteXmlFiles>
-            <suiteXmlFile>Smoke/.xml</suiteXmlFile>
+            <suiteXmlFile>Smoke.xml</suiteXmlFile>
           </suiteXmlFiles>
         </configuration>
   </plugin>
