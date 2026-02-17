@@ -34,5 +34,9 @@ public class DWS_LoginPageTest {
 		
 	}
 	
+	@Test
+	public void sample() {
+		System.out.println("ok");
+	}
 
 }
